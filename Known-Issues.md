@@ -34,9 +34,9 @@ the boat you sailed in on, not for a boat you are looking at before buying.
 
 ## No comparison against the previous rig
 
-The markers show where the rig stands now. They do not show where it stood before the
-pending order, so comparing means remembering where the ball was. A ghost marker for the
-previous state is the most likely next addition.
+The markers show where the rig stands now, not where it stood before the pending order, so
+comparing means remembering where the ball was. Ghost markers for the previous state were
+built and taken back out: on a boat mid-order they were more clutter than help.
 
 ## The overlay camera
 
@@ -47,9 +47,3 @@ occluded rather than a broken screen.
 
 If every layer on your install is already named by other mods, the mod cannot claim one and
 falls back automatically. It logs when this happens.
-
-## Wind angle is a single sample
-
-Balance is judged at one apparent wind angle, close hauled by default. A rig that balances
-close hauled may behave differently on a reach. The angle is configurable, but the gizmo
-shows one at a time rather than a range.

@@ -11,9 +11,12 @@ shipyard: marker visibility is re-read on every shipyard visit.
 | `ShowCenterOfEffort` | `true` | the magenta marker |
 | `ShowCenterOfLateralResistance` | `true` | the blue marker |
 | `ShowCenterOfMass` | `true` | the yellow marker |
+| `ShowReefTrack` | `true` | with a sail selected, where the center of effort would go if you furled it |
+| `ShowBalanceRing` | `true` | the ring showing the helm at every point of sail |
+| `ShowSailForces` | `false` | an arrow for each sail's force at the wind arrow's angle |
 
-These are also the three buttons in game. Clicking a button writes the setting, so a marker
-you hide stays hidden next session.
+The three markers, the ring and the sail forces are also buttons in game. Clicking a
+button writes the setting, so a marker you hide stays hidden next session.
 
 ## Interface
 

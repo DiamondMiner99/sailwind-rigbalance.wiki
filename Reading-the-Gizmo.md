@@ -97,6 +97,20 @@ sail pushing her bow up or down", read before touching anything. It is not drawn
 reefing that sail would swing the reading through a sign change, where a straight line
 would lie about the path.
 
+## Sail forces
+
+The pink arrow button draws an arrow at each sail's center of effort, showing the force that
+sail makes at the wind arrow's angle, trimmed for best drive. Only the horizontal part is
+drawn, the side force and the drive, because that is the part that decides the helm. The
+sail pulling hardest gets the longest arrow and the rest are in proportion, so the arrows
+compare sails with each other rather than giving a number of newtons.
+
+This is the answer to "why is the magenta marker there". The center of effort is where the
+sails' forces balance out, not the middle of the sail area, so one big sail pulling hard
+drags it toward itself. A large jib on a reach, for example, can pull the center of effort
+well forward of where the canvas alone would put it. Swing the wind arrow and watch the
+arrows change length to see why the marker moves.
+
 ## The yellow marker
 
 The center of mass behaves differently from the other two, and it is worth knowing why.
@@ -119,11 +133,12 @@ heeling lever.
 
 ## The buttons
 
-Four round buttons sit in the top right. The three colored discs match the three markers;
+Five round buttons sit in the top right. The three colored discs match the three markers;
 click one to hide or show that marker, and the choice is remembered across sessions. The
 fourth, a small ring wearing the rose's own colors, hides the balance ring, and turning it
 off also skips the sweep behind it, which is most of what the mod spends on each rig
-change. Hover any button for its name. The strip itself is fixed in place.
+change. The fifth, a pink arrow, shows the sail forces. Hover any button for its name. The
+strip itself is fixed in place.
 
 ## The red marker
 
