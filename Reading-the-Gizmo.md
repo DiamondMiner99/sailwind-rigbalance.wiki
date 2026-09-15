@@ -102,8 +102,26 @@ would lie about the path.
 The pink arrow button draws an arrow at each sail's center of effort, showing the force that
 sail makes at the wind arrow's angle, trimmed for best drive. Only the horizontal part is
 drawn, the side force and the drive, because that is the part that decides the helm. The
-sail pulling hardest gets the longest arrow and the rest are in proportion, so the arrows
-compare sails with each other rather than giving a number of newtons.
+sail pulling hardest gets the longest arrow and the rest are in proportion.
+
+Each arrow has that sail's force written beside its head. Read the numbers rather than the
+lengths when comparing sails, because the arrows are drawn in 3D and perspective distorts
+them: an arrow pointing toward you looks shorter than it is.
+
+The button cycles through three states: off, arrows with the force in kilonewtons, and arrows
+with the force as a percentage. The unit is printed on every label, so you can always tell
+which you are looking at.
+
+- **Kilonewtons** is the sail's force in a 10 m/s (about 19 knot) apparent wind, the wind the
+  mod evaluates every rig in. In a stronger or lighter wind every sail's force goes up or down
+  together, so the comparison between sails holds at any wind.
+- **Percent** is that sail's share of all the sails' force added together, ignoring which way
+  each one pulls, so the numbers on a rig add up to 100.
+
+Neither number is how much a sail drives the boat forward, since a sail pulling mostly
+sideways counts as much as one pulling ahead, and neither is how much it moves the magenta
+marker, which also depends on where along the boat the sail sits. Sails under 3 percent keep
+their arrow but get no number, to keep a big rig readable.
 
 This is the answer to "why is the magenta marker there". The center of effort is where the
 sails' forces balance out, not the middle of the sail area, so one big sail pulling hard
@@ -145,5 +163,5 @@ strip itself is fixed in place.
 If the magenta marker turns red and a line of text appears, one of the sails on the boat
 has a center of effort that does not follow its own size, so the combined figure is
 unreliable. In practice this meant one of Shipyard Expansion's three added lug sails, which
-Shipyard Expansion fixed in v0.11.0. On SE v0.10.1 and earlier you will still see it. See
+Shipyard Expansion fixed in v0.11.0. On SE v0.10.1 and earlier you will see it. See
 [Mod Compatibility](Mod-Compatibility).
